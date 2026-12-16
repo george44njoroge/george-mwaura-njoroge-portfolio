@@ -362,7 +362,11 @@ h1 em, h2 em { color: var(--green); font-weight: 400; }
 .document-icon { display: grid; flex: 0 0 auto; width: 36px; aspect-ratio: 1; place-items: center; border: 1px solid var(--gold); color: var(--green); font-size: 1rem; }
 .documents-note h3 { margin-bottom: .15rem; color: var(--navy); font-size: .84rem; }
 .documents-note p { margin: 0; color: var(--muted); font-size: .76rem; }
-.documents-status { margin-left: auto; color: var(--green); font-size: .68rem; font-weight: 700; white-space: nowrap; }
+.documents-copy { flex: 1 1 260px; }
+.document-downloads { display: grid; gap: .45rem; flex: 0 1 230px; }
+.document-downloads a { display: inline-flex; align-items: baseline; gap: .35rem; width: fit-content; color: var(--green); font-size: .72rem; font-weight: 700; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.document-downloads a:hover { color: var(--navy); }
+.document-downloads a span { color: var(--muted); font-size: .64rem; font-weight: 500; }
 
 .direction {
   display: grid;
@@ -483,8 +487,8 @@ h1 em, h2 em { color: var(--green); font-weight: 400; }
   .credential h3 { font-size: 1rem; }
   .credential-date { grid-column: 2; text-align: left; }
   .documents-note { align-items: flex-start; flex-wrap: wrap; padding: 1rem; }
-  .documents-note > div { flex: 1 1 calc(100% - 55px); }
-  .documents-status { margin-left: 52px; }
+  .documents-copy { flex: 1 1 calc(100% - 55px); }
+  .document-downloads { flex: 1 1 100%; margin-left: 52px; }
   .direction { padding-block: 4.5rem; }
   .direction-label { padding: 0; }
   .direction-copy h2 { font-size: clamp(2.35rem, 10vw, 3.25rem); }
